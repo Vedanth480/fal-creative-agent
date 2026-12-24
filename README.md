@@ -1,6 +1,6 @@
 # Creative Studio — AI Creative Agent
 
-A calm, light-theme AI creative studio built with Next.js (App Router), TypeScript, Tailwind CSS, and the **fal Agent SDK** (`@fal-ai/client@1.11.0-alpha.4`). Describe an image or video to create, attach reference photos/videos or paste media URLs to edit, answer agent clarifications inline, and revisit past conversations.
+A calm AI creative studio built with Next.js (App Router), TypeScript, Tailwind CSS, and the **fal Agent SDK** (`@fal-ai/client@1.11.0-alpha.4`). Describe an image or video to create, attach reference photos/videos or paste media URLs to edit, answer agent clarifications inline, and revisit past conversations.
 
 ## Setup / Running Locally
 
